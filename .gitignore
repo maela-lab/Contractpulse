@@ -1,0 +1,20 @@
+# Generated data & database
+data/contracts.csv
+database/contracts.db
+
+# Trained model binaries
+models/*.pkl
+
+# Temporary screenshots
+screen_tab*.png
+assets/check_logo.png
+screenshot_app.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Streamlit
+.streamlit/
